@@ -12,10 +12,10 @@ MT5 交易和能量流标识放在同一个界面里。
 | [x-duck.com 下载中心](https://x-duck.com/download.html) | **主渠道**：版本说明、升级指引、完整包 / 差异包 |
 | [GitHub Releases](https://github.com/shujunbai/x-duck-releases/releases) | 镜像与历史版本归档 |
 
-最新版：**0.2.0rc46**（Windows 64 位）
+最新版：**0.2.0rc47**（Windows 64 位）
 
-- **完整包** `X-DUCK-0.2.0rc46-win64.zip`（约 106 MB）—— 任意版本安装 / 覆盖安装
-- **差异包** `X-DUCK-0.2.0rc46-win64-delta-from-rc45.zip`（约 40 MB）—— 仅用于 rc45 → rc46
+- **完整包** `X-DUCK-0.2.0rc47-win64.zip`（约 101 MB）—— 任意版本安装 / 覆盖安装
+- **差异包** `X-DUCK-0.2.0rc47-win64-delta-from-rc46.zip`（约 37.5 MB）—— 仅用于 rc46 → rc47
 - 校验文件 `SHA256SUMS.txt` 随 Release 提供
 
 > 本仓库只发布安装包、文档与更新日志，**不包含源代码**。
@@ -43,8 +43,8 @@ MT5 交易和能量流标识放在同一个界面里。
 
 ## 升级
 
-- 已装 rc45：程序内会提示新版本，按提示升级（走差异包）
-- rc44 或更早：下载完整包覆盖安装
+- 已装 rc46：程序内会提示新版本，按提示升级（走差异包）
+- rc45 或更早：下载完整包覆盖安装
 - 升级前建议退出正在运行的终端
 
 ## 文档
