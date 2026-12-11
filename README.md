@@ -12,11 +12,12 @@ MT5 交易和能量流标识放在同一个界面里。
 | [x-duck.com 下载中心](https://x-duck.com/download.html) | **主渠道**：版本说明、升级指引、完整包 / 差异包 |
 | [GitHub Releases](https://github.com/shujunbai/x-duck-releases/releases) | 镜像与历史版本归档 |
 
-最新版：**0.2.0rc48**（Windows 64 位）
+最新版：**0.2.0rc49**（Windows 64 位）
 
-- **完整包** `X-DUCK-0.2.0rc48-win64.zip`（约 101 MB）—— 任意版本安装 / 覆盖安装
-- **差异包** `X-DUCK-0.2.0rc48-win64-delta-from-rc47.zip`（约 37.5 MB）—— 仅用于 rc47 → rc48
+- **完整包** `X-DUCK-0.2.0rc49-win64.zip`（约 102 MB）—— 任意版本安装 / 覆盖安装
 - 校验文件 `SHA256SUMS.txt` 随 Release 提供
+
+> rc49 未提供差异包：本版修复了登录凭证处理，完整包覆盖安装更稳妥。
 
 > 本仓库只发布安装包、文档与更新日志，**不包含源代码**。
 
